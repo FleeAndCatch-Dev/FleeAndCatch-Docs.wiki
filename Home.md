@@ -1,6 +1,6 @@
-<img src="https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/blob/master/FleeAndCatch-App/FleeAndCatch-App/FleeAndCatch_App.UWP/Assets/Images/FleeAndCatch_Logo.png" width="100">
+#Welcome to the FleeAndCatch wiki!
 
-Welcome to the FleeAndCatch-Docs wiki!
+<img src="https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/blob/master/FleeAndCatch-App/FleeAndCatch-App/FleeAndCatch_App.UWP/Assets/Images/FleeAndCatch_Logo.png" width="100">
 
 FleeAndCatch is a project about swarm behaviour to control a lot of small robots in a close system. This project is a part of the education of the cooperatice state university Karlsruhe germany.
 
