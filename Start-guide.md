@@ -45,16 +45,20 @@ If you want develop your software in eclipse, you can add a special tool for cre
 * In the menu you can connect your robot to a wireless router
 * Now you can choose the new ip address to connect your computer with the EV3
 
+## Start the application
+* Use our [releases](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Docs/wiki/Releases#lego-mindstorm-ev3-lejos)
+* Download our repository to build your own EV3 leJos application
+
 # Setup the server application
 <img align="right" src="https://upload.wikimedia.org/wikipedia/de/e/e1/Java-Logo.svg" height="100">
 
-* Use our releases
+* Use our [releases](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Docs/wiki/Releases#java-server-application)
 * Download our repository to build your own server application
 
 # Setup the mobile application
 <img align="right" src="https://www.xamarin.com/content/images/pages/branding/assets/xamarin-logo.png" width="250">
 
-* Use our releases for your specific device
+* Use our [releases](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Docs/wiki/Releases#xamarin-mobile-application) for your specific device
 * Download our repository to build your own mobile application
 
 ##Build your own application with our sources
