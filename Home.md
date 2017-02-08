@@ -6,6 +6,6 @@ FleeAndCatch is a project about swarm behaviour to control a lot of small robots
 
 The system is build by three different applications, which you can find in our repositories.
 
-FleeAndCatch-App [App](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App)
-FleeAndCatch-Backend [Backend](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Backend)
-FleeAndCatch-Robot [Robot](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Robot)
+* FleeAndCatch-App [App](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App)
+* FleeAndCatch-Backend [Backend](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Backend)
+* FleeAndCatch-Robot [Robot](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Robot)
