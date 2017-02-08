@@ -16,7 +16,7 @@ If you want develop your software in eclipse, you can add a special tool for cre
 ### USB
 * Connect the EV3 to your computer with the USB cable
 
-#### Windows 7 und 8
+#### Windows 7 and 8
 * Download this zip package, [rndis.zip](http://clab2.phbern.ch/lego/EV3Autonom/download/rndis.zip)
 * Unpack the file
 * Start your Device-Manager
