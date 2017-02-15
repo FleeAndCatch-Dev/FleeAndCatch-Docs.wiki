@@ -11,6 +11,7 @@ We only support Android and Windows application, if you would use iOS, you need 
 
 ## Android
 
+[Newest release](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/blob/spectator/releases/v1.0.1.1/fleeandcatch.fleeandcatch.apk)
 * [v1.0.1.1_beta](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/blob/spectator/releases/v1.0.1.1/fleeandcatch.fleeandcatch.apk)
 
 ## Windows
