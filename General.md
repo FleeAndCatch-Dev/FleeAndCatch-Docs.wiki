@@ -4,6 +4,10 @@ Our idea behind the project is to control a big swarm behavior of little robots 
 
 # The technical base
 
+For the technical basic of the different applications, we use Xamarin for a cross platform app development and java for a desktop application and for the developing the robot controlling system.
+
+-- not finish, is in work
+
 # Our functionalities
 
 # Summary
