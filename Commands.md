@@ -31,7 +31,7 @@ Sub commands:
 # App and Backend
 ## Synchronization
 
-This command synchronize the data of the different devices. The Application and Backend use some more commands for synchronize the hole data.
+This command synchronize the data of the different devices. The Application and Backend use some different commands for synchronize the hole data.
 
 | Objects        | Definition           |
 | ------------- |:-------------:|
@@ -50,7 +50,7 @@ Sub commands:
 
 ## Szenario
 
-This command control the object of a szenario and handle the different operations that exist of the szenarios.
+This command szenario controls the object of a szenario and handle the different operations that exist of the szenarios.
 
 | Objects        | Definition           |
 | ------------- |:-------------:|
@@ -68,7 +68,37 @@ Sub commands:
 * Synchron
 * Follow
 
-# Robot
+# Backend and Robot
 ## Synchronization
-### CurrentRobot
+
+This command synchronize the data of the different devices. The Backend and Robot use some different commands for synchronize the hole data.
+
+| Objects        | Definition           |
+| ------------- |:-------------:|
+| String id     | Represents the sub commands |
+| String type   | Represents a command of the sub command |
+| String apiid  | Represents the id of the api |
+| ClientIdentification identification | Represents the identification object of the connected client |
+| List<Robot> robots | Represents a list of all current robots |
+
+Sub commands:
+* CurrentRobot
+
 ## Control
+
+This command control controls the robot in different sub commands.
+
+| Objects        | Definition           |
+| ------------- |:-------------:|
+| String id     | Represents the sub commands |
+| String type   | Represents a command of the sub command |
+| String apiid  | Represents the id of the api |
+| Robot robot | Represents the current robot |
+| Steering steering | Represents the steering of the robot |
+
+Sub commands:
+* Begin
+* End
+* Start
+* Stop
+* Control
