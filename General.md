@@ -4,7 +4,7 @@ Our idea behind the project is to control a big swarm behavior of little robots 
 
 # The technical base
 
-For the technical basic of the different applications, we use Xamarin for a cross platform app development and java for a desktop application and for the developing the robot controlling system.
+For our different applications, we use some popular technical basics. In the mobile app, we use Xamarin to develop a cross platform application for Android, iOS and Windows. For a overview about a szenario, we develop a server application with java. The robot is also programmed in java with the system basic for the LEGO robot EV3.
 
 -- not finish, is in work
 
