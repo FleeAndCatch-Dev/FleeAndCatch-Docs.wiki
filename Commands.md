@@ -1,6 +1,5 @@
-# Communication Commands
-## All
-### Connection
+# All
+## Connection
 
 This command starts or stops a connection to a exist backend service in the local network. For the connection, you need the ip address of the service.
 
@@ -15,8 +14,22 @@ Sub commands:
 * Connect
 * Disconnect
 
-## App and Backend
-### Synchronization
+## Exception
+
+| Objects        | Definition           |
+| ------------- |:-------------:|
+| String id     | Represents the sub commands |
+| String type   | Represents a command of the sub command |
+| String apiid  | Represents the id of the api |
+| ClientIdentification identification | Represents the identification object of the connected client |
+| Exception exception | Represents the current exception |
+
+Sub commands:
+* Undefinied
+* Unhandeld disconnection
+
+# App and Backend
+## Synchronization
 
 This command synchronize the data of the different devices. The Application and Backend use some more commands for synchronize the hole data.
 
@@ -35,7 +48,7 @@ Sub commands:
 * AllSzenarios
 * CurrentSzenario
 
-### Szenario
+## Szenario
 
 This command control the object of a szenario and handle the different operations that exist of the szenarios.
 
@@ -55,21 +68,7 @@ Sub commands:
 * Synchron
 * Follow
 
-### Exception
-
-| Objects        | Definition           |
-| ------------- |:-------------:|
-| String id     | Represents the sub commands |
-| String type   | Represents a command of the sub command |
-| String apiid  | Represents the id of the api |
-| ClientIdentification identification | Represents the identification object of the connected client |
-| Exception exception | Represents the current exception |
-
-Sub commands:
-* Undefinied
-* Unhandeld disconnection
-
-## Robot
-### Synchronization
-#### CurrentRobot
-### Control
+# Robot
+## Synchronization
+### CurrentRobot
+## Control
