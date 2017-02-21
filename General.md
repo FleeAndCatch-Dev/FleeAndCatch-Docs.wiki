@@ -8,6 +8,8 @@ For our different applications, we use some popular technical basics. In the mob
 
 # Our functionalities
 
+
+
 * Spectator
 * Control
 * Synchron
