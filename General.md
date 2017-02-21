@@ -4,9 +4,7 @@ Our idea behind the project is to control a big swarm behavior of little robots 
 
 # The technical base
 
-For our different applications, we use some popular technical basics. In the mobile app, we use Xamarin to develop a cross platform application for Android, iOS and Windows. For a overview about a szenario, we develop a server application with java. The robot is also programmed in java with the system basic for the LEGO robot EV3.
-
--- not finish, is in work
+For our different applications, we use some popular technical basics. In the mobile app, we use Xamarin to develop a cross platform application for Android, iOS and Windows to support a huge range of devices. The desktop and robot application is develop with java to run that on Windows and Linux platforms. For run the java application on the LEGO EV3 robot, we use the leJos environment with a java runtime and the EV3 libraries with interfaces of different components.
 
 # Our functionalities
 
