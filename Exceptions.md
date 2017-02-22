@@ -4,9 +4,9 @@ Here you can see the exception code of this project and the definitons. For ever
 
 | Exception id | Application |
 | ------------- |:-------------:|
-| 100 | Backend |
-| 200 | Robot |
-| 300 | App |
+| 1 | Backend |
+| 2 | Robot |
+| 3 | App |
 
 # FleeAndCatch - Backend
 
