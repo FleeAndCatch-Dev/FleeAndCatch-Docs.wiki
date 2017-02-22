@@ -10,7 +10,7 @@
 | ------------- |:-------------:|
 | id | definition |
 
-# FleeANdCatch - Robot
+# FleeAndCatch - Robot
 
 | Exception id | Definition |
 | ------------- |:-------------:|
