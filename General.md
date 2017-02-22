@@ -9,7 +9,6 @@ For our different applications, we use some popular technical basics. In the mob
 # Our functionalities
 
 ## Spectator
-
 In the spectator mode you can choose a runnable szenario to get some informations about that. The app sends for this the hole time a synchronization command to get always the actual data of this szenario.
 
 ## Control
