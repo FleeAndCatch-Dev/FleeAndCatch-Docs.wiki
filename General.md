@@ -9,10 +9,19 @@ For our different applications, we use some popular technical basics. In the mob
 # Our functionalities
 
 ## Spectator
-In the spectator mode you can choose a runnable szenario to get some informations about that. The app sends for this the hole time a synchronization command to get always the actual data of this szenario.
+
+In the spectator szenario, you can choose a runnable szenario to get some informations about that. The app sends for this the hole time a synchronization command to get always the actual data of this szenario.
 
 ## Control
+
+In the control szenario, you can choose a active robot from a list and control him in a new szenario. This szenario only accept the control of one robot. For the control, we use the sensors of the mobile device and send commands of that basic.
+
 ## Synchron
+
+In the synchron szenario, you can choose a list of robots with a minimum size of two. All robots in this szenario get the same commands to look like a swarm behavior. This is the simplest version of a swarm behavior.
+
 ## Follow
+
+In the follow szenario, you can choose a list of robots with a minimum size of two. All robots in this szenario get the same commands to look like a swarm behavior. This is the simplest version of a swarm behavior.
 
 # Summary
