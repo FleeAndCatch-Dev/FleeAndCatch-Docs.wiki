@@ -29,6 +29,12 @@ Here you can see the exception code of this project and the definitons. For ever
 | 208 | Could not receive the json data. Client.receiveCmd() |
 | 209 | Could not send the json data. Client.sendCmd() |
 | 210 | Could not disconnect from the backend. Client.disconnect() |
+| 211 | Wrong connection type in json data. Interpreter.connection() |
+| 212 | Wrong control type in json data. Interpreter.control() |
+| 213 | Undefinied exception. Interpreter.exception() |
+| 214 | Wrong exception type in json data. Interpreter.exception() |
+| 215 | Wrong command type in json data. Interpreter.parse() |
+| 216 | Wrong apiid in json data. Interpreter.parse() |
 
 # FleeAndCatch - App
 
