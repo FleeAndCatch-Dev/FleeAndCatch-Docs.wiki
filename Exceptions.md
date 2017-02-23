@@ -16,7 +16,15 @@ Here you can see the exception code of this project and the definitons. For ever
 | 101 | Could not open the server socket. Server.open() |
 | 102 | Invoke the open server thread. Server.listen() |
 | 103 | The server socket is null. Server.listen() |
-| 104 | Could not instance the user interface. Program.main() |
+| 104 | Could not set no delay to the socket. Server.listen() |
+| 105 | Could not send the handleDisconnection excpetion. Server.listen() |
+| 106 | Could not instance the streams for communication. Server.newClient() |
+| 107 | The generated streams doesn't exist any more. Server.newClient() |
+| 108 | Could not send json data. Server.sendCmd() |
+| 109 | Could not receive json data. Server.receiveCmd() |
+| 110 | Could not remove the client. Server.removeClient() |
+| 111 | Could not generate json string. Server.checkCmd() |
+| 112 | The disconnected device doesn't exist any more. Server.handleDisconnection() |
 
 # FleeAndCatch - Robot
 
