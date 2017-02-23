@@ -19,7 +19,7 @@ Here you can see the exception code of this project and the definitons. For ever
 | Exception id | Definition |
 | ------------- |:-------------:|
 | 200 | Could not instance the selected robot. ViewController.getSelectedRobot() |
-| 201 | |
+| 201 | Could not instance the sensors of the robot. Robot.initComponents() |
 | 202 | Could not connect to the backend, unknown host. Client.startConnection() |
 | 203 | Could not connect to the backend, io exception. Client.startConnection() |
 | 204 | Could not set no delay to the socket. Client.startConnection() |
@@ -35,6 +35,7 @@ Here you can see the exception code of this project and the definitons. For ever
 | 214 | Wrong exception type in json data. Interpreter.exception() |
 | 215 | Wrong command type in json data. Interpreter.parse() |
 | 216 | Wrong apiid in json data. Interpreter.parse() |
+| 216 | Invoke steering thread. RobotControll.initComponents() |
 
 # FleeAndCatch - App
 
