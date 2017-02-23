@@ -69,4 +69,10 @@ Here you can see the exception code of this project and the definitons. For ever
 
 | Exception id | Definition |
 | ------------- |:-------------:|
-| 300 | definition |
+| 300 | The object could not parse into a json object. Command.toJsonObject() |
+| 301 | The connection could not established. Client.Listen() |
+| 302 | The created socket doesn't exist any more. Client.Listen() |
+| 303 | The json command could not receive. Client.ReceiveCmd() |
+| 304 | The json command could not send. Client.SendCmd() |
+| 305 | The device could not disconnect. Client.Disconnect() |
+| 306 | There is no connection to the backend. Client.Close() |
