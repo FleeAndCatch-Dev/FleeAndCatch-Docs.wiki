@@ -29,6 +29,18 @@ Here you can see the exception code of this project and the definitons. For ever
 | 114 | Wrong apiid of the json string. Interpreter.parse() |
 | 115 | Wrong command type of the json command. Interpreter.parse() |
 | 116 | The json object does't exist any more. Interpreter.parse() |
+| 117 | Wrong identification type of device. Interpreter.connection() |
+| 118 | Wrong connection type of json command. Interpreter.connection() |
+| 119 | Robot can not get a list of robots. Interpreter.synchronization() |
+| 120 | Robot can not get a list of szenarios. Interpreter.synchronization() |
+| 121 | Robot can not get a szenario. Interpreter.synchronization() |
+| 122 | Wrong synchronization type of json command. Interpreter.synchronization() |
+| 123 | Wrong szenario type of json command. Interpreter.szenario() |
+| 124 | This szenario doesn't exist any more. Interpreter.szenario() |
+| 125 | The client to send the json command doesn't exist any more. Interpreter.szenarioControl() |
+| 126 | Wrong control type of json command. Interpreter.szenarioControl() |
+| 127 | Unknown exception in json command. Interpreter.exception() |
+| 128 | Wrong exception type of json command. Interpreter.exception() |
 
 # FleeAndCatch - Robot
 
