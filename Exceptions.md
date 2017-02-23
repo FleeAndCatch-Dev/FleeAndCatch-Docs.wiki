@@ -25,6 +25,10 @@ Here you can see the exception code of this project and the definitons. For ever
 | 110 | Could not remove the client. Server.removeClient() |
 | 111 | Could not generate json string. Server.checkCmd() |
 | 112 | The disconnected device doesn't exist any more. Server.handleDisconnection() |
+| 113 | Could not parse the string into an json object. Interpreter.parse() |
+| 114 | Wrong apiid of the json string. Interpreter.parse() |
+| 115 | Wrong command type of the json command. Interpreter.parse() |
+| 116 | The json object does't exist any more. Interpreter.parse() |
 
 # FleeAndCatch - Robot
 
