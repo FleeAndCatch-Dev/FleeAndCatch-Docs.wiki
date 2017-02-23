@@ -2,7 +2,7 @@
 
 Here you can see the exception code of this project and the definitons. For every application exist specified exception codes, which they can alway be verify. The first number represents the application and the last two numbers represents the logical id of the exception.
 
-| Exception id | Application |
+| Exception     id | Application |
 | ------------- |:-------------:|
 | 1 | Backend |
 | 2 | Robot |
