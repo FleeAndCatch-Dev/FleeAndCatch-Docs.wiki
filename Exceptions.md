@@ -90,4 +90,8 @@ Here you can see the exception code of this project and the definitons. For ever
 | 317 | The szenario could not generate. RobotListPageModel.BContinue_OnCommand() |
 | 318 | The robot could not be update. RobotListPageModel.UpdateRobotList() |
 | 319 | Wrong szenario type. SzenarioInformationPageModel.BStart_OnCommand() |
+| 320 | There doesn't exist a szenario. ControlPageModel.Init() |
+| 321 | There doesn't exist a szenario. SpectatorPageModel.Init() |
+| 322 | There is no connection to the backend. RobotListPageModel.UpdateRobotList() |
+| 323 | There is no connection to the backend. SzenarioListPageModel.UpdateSzenarioList() |
 | 399 | Not implemented. |
