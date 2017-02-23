@@ -1,7 +1,7 @@
 # All
 ## Connection
 
-This command starts or stops a connection to a exist backend service in the local network. For the connection, you need the ip address of the service.
+This command starts or stops a connection to an existent backend service in the local network. For the connection, you need the ip address of the service.
 
 | Objects        | Definition           |
 | ------------- |:-------------:|
