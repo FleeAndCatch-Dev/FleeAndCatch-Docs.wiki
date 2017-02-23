@@ -19,13 +19,16 @@ Here you can see the exception code of this project and the definitons. For ever
 | Exception id | Definition |
 | ------------- |:-------------:|
 | 200 | Could not instance the selected robot. ViewController.getSelectedRobot() |
-| 201 | Could not instance the selected robot. ViewController.getSelectedRobot() |
+| 201 | |
 | 202 | Could not connect to the backend, unknown host. Client.startConnection() |
 | 203 | Could not connect to the backend, io exception. Client.startConnection() |
 | 204 | Could not set no delay to the socket. Client.startConnection() |
 | 205 | Lost the connection. Client.startConnection() |
 | 206 | Could not connect to the backend, time out. Client.startConnection() |
 | 207 | Invoke connection thread. Client.startConnection() |
+| 208 | Could not receive the json data. Client.receiveCmd() |
+| 209 | Could not send the json data. Client.sendCmd() |
+| 210 | Could not disconnect from the backend. Client.disconnect() |
 
 # FleeAndCatch - App
 
