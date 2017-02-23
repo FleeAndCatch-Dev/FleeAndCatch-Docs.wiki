@@ -12,7 +12,11 @@ Here you can see the exception code of this project and the definitons. For ever
 
 | Exception id | Definition |
 | ------------- |:-------------:|
-| 100 | definition |
+| 100 | Could not instance the user interface. Program.main() |
+| 100 | Could not instance the user interface. Program.main() |
+| 100 | Could not instance the user interface. Program.main() |
+| 100 | Could not instance the user interface. Program.main() |
+| 100 | Could not instance the user interface. Program.main() |
 
 # FleeAndCatch - Robot
 
