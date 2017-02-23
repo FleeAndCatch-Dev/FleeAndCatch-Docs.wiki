@@ -2,7 +2,7 @@
 
 <img align="right" src="https://github.com/FleeAndCatch-Dev/FleeAndCatch-Docs/blob/master/images/logos/UWP/FleeAndCatch_Logo.png" width="200">
 
-FleeAndCatch is a project about swarm behaviour to control a lot of small robots in a close system. This project is a part of the education of the cooperatice state university Karlsruhe germany.
+FleeAndCatch is a project about swarm behaviour to control a lot of small robots in a closed system. This project is a part of the education of the cooperatice state university Karlsruhe germany.
 
 The system is build by three different applications, which you can find in our repositories.
 
