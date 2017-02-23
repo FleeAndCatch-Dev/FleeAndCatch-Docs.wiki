@@ -18,7 +18,11 @@ Here you can see the exception code of this project and the definitons. For ever
 
 | Exception id | Definition |
 | ------------- |:-------------:|
-| 200 | definition |
+| 200 | Could not instance the selected robot. ViewController.getSelectedRobot() |
+| 201 | Could not connect to the backend, unknown host. Client.startConnection() |
+| 202 | Could not instance the selected robot. ViewController.getSelectedRobot() |
+| 203 | Could not instance the selected robot. ViewController.getSelectedRobot() |
+| 204 | Could not instance the selected robot. ViewController.getSelectedRobot() |
 
 # FleeAndCatch - App
 
