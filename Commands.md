@@ -1,7 +1,7 @@
 # All
 ## Connection
 
-This command starts or stops a connection to an existent backend service in the local network. For the connection, you need the ip address of the service.
+The connection command starts or stops a connection to an existent backend service in the local network. For the connection, you need the ip address of the service.
 
 | Objects        | Definition           |
 | ------------- |:-------------:|
@@ -31,7 +31,7 @@ Sub commands:
 # App and Backend
 ## Synchronization
 
-This command synchronize the data of the different devices. The Application and Backend use some different commands for synchronize the hole data.
+The synchronization command synchronize the data of the different devices. The Application and Backend use some different commands for synchronize the hole data.
 
 | Objects        | Definition           |
 | ------------- |:-------------:|
@@ -50,7 +50,7 @@ Sub commands:
 
 ## Szenario
 
-This command szenario controls the object of a szenario and handle the different operations that exist of the szenarios.
+The szenario command controls the object of a szenario and handle the different operations that exist of the szenarios.
 
 | Objects        | Definition           |
 | ------------- |:-------------:|
@@ -71,7 +71,7 @@ Sub commands:
 # Backend and Robot
 ## Synchronization
 
-This command synchronize the data of the different devices. The Backend and Robot use some different commands for synchronize the hole data.
+The synchronization command synchronize the data of the different devices. The Backend and Robot use some different commands for synchronize the hole data.
 
 | Objects        | Definition           |
 | ------------- |:-------------:|
@@ -86,7 +86,7 @@ Sub commands:
 
 ## Control
 
-This command control controls the robot in different sub commands.
+The control command controls the robot with different sub commands.
 
 | Objects        | Definition           |
 | ------------- |:-------------:|
