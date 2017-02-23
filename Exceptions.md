@@ -76,3 +76,18 @@ Here you can see the exception code of this project and the definitons. For ever
 | 304 | The json command could not send. Client.SendCmd() |
 | 305 | The device could not disconnect. Client.Disconnect() |
 | 306 | There is no connection to the backend. Client.Close() |
+| 307 | The given ip address could not parse. Client.ParseAddress() |
+| 308 | The json command could not parse. Client.checkCmd() |
+| 309 | The connection already exist. Client.Connect() |
+| 310 | Wrong command type of json command. Interpreter.Parse() |
+| 311 | The json commad doesn't exist. Interpreter |
+| 312 | Wrong connection type of json command. Interpreter.Connection() |
+| 313 | Wrong synchronization type of json command. Interpreter.Synchronization() |
+| 313 | Wrong szenario type of json command. Interpreter.Szenario() |
+| 314 | Wrong exception type of json command. Interpreter.Exception() |
+| 315 | The address for communication is empty. SignInPageModel.BSignIn_OnCommand() |
+| 316 | Could not connect to the backend. SignInPageModel.Connect() |
+| 317 | The szenario could not generate. RobotListPageModel.BContinue_OnCommand() |
+| 318 | The robot could not be update. RobotListPageModel.UpdateRobotList() |
+| 319 | Wrong szenario type. SzenarioInformationPageModel.BStart_OnCommand() |
+| 399 | Not implemented. |
