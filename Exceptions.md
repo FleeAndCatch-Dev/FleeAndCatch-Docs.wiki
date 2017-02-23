@@ -13,10 +13,10 @@ Here you can see the exception code of this project and the definitons. For ever
 | Exception id | Definition |
 | ------------- |:-------------:|
 | 100 | Could not instance the user interface. Program.main() |
-| 100 | Could not instance the user interface. Program.main() |
-| 100 | Could not instance the user interface. Program.main() |
-| 100 | Could not instance the user interface. Program.main() |
-| 100 | Could not instance the user interface. Program.main() |
+| 101 | Could not open the server socket. Server.open() |
+| 102 | Invoke the open server thread. Server.listen() |
+| 103 | The server socket is null. Server.listen() |
+| 104 | Could not instance the user interface. Program.main() |
 
 # FleeAndCatch - Robot
 
