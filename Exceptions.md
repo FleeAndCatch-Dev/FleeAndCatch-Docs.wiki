@@ -63,7 +63,7 @@ Here you can see the exception code of this project and the definitons. For ever
 | 214 | Wrong exception type in json data. Interpreter.exception() |
 | 215 | Wrong command type in json data. Interpreter.parse() |
 | 216 | Wrong apiid in json data. Interpreter.parse() |
-| 216 | Invoke steering thread. RobotControll.initComponents() |
+| 217 | Invoke steering thread. RobotControll.initComponents() |
 
 # FleeAndCatch - App
 
