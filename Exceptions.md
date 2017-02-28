@@ -41,6 +41,7 @@ Here you can see the exception code of this project and the definitons. For ever
 | 126 | Wrong control type of json command. Interpreter.szenarioControl() |
 | 127 | Unknown exception in json command. Interpreter.exception() |
 | 128 | Wrong exception type of json command. Interpreter.exception() |
+| 129 | Wrong control type of json command. Interpreter.control() |
 
 # FleeAndCatch - Robot
 
