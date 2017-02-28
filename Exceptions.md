@@ -36,7 +36,7 @@ Here you can see the exception code of this project and the definitons. For ever
 | 121 | Robot can not get a szenario. Interpreter.synchronization() |
 | 122 | Wrong synchronization type of json command. Interpreter.synchronization() |
 | 123 | Wrong szenario type of json command. Interpreter.szenario() |
-| 124 | This szenario doesn't exist any more. Interpreter.szenario() |
+| 124 | This szenario doesn't exist any more. SzenarioController.close() |
 | 125 | The client to send the json command doesn't exist any more. Interpreter.szenarioControl() |
 | 126 | Wrong control type of json command. Interpreter.szenarioControl() |
 | 127 | Unknown exception in json command. Interpreter.exception() |
