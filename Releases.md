@@ -11,12 +11,13 @@ We only support Android and Windows application, if you would use iOS, you need 
 
 ## Android
 
-[Newest release](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/blob/multiSzenarios/releases/v1.1.0.1/fleeandcatch.fleeandcatch.apk)
+[Newest release](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/multiSzenarios/releases/v1.1.0.2/fleeandcatch.fleeandcatch.apk)
 * [v1.0.1.1](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/master/releases/v1.0.1.1/fleeandcatch.fleeandcatch.apk)
 * [v1.0.1.2](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/spectator/releases/v.1.0.1.2/fleeandcatch.fleeandcatch.apk)
 * [v1.0.1.3](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/spectator/releases/v1.0.1.3/fleeandcatch.fleeandcatch.apk)
 * [v1.1.0.0](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/master/releases/v1.1.0.0/fleeandcatch.fleeandcatch.apk)
-* [v1.1.0.1](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/blob/multiSzenarios/releases/v1.1.0.1/fleeandcatch.fleeandcatch.apk)
+* [v1.1.0.1](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/multiSzenarios/releases/v1.1.0.1/fleeandcatch.fleeandcatch.apk)
+* [v1.1.0.2](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/multiSzenarios/releases/v1.1.0.2/fleeandcatch.fleeandcatch.apk)
 
 ## Windows
 
