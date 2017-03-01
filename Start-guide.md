@@ -10,7 +10,7 @@ First you need a SD-Card at least 8 GB and highest 32 GB  to install there a sys
 Now you need to install the downloaded leJos EV3 system to your computer. In the end you get a link to download the specific system image for your robot. Download it and write it with the software on your SD-Card.
 
 ## Install eclipse leJos Add-On
-If you want develop your software in eclipse, you can add a special tool for create a leJos project. For that go to Help -> Install New Software and put in "http://lejos.sourceforge.net/tools/eclipse/plugin/ev3" for install the add on. Now you can create our own leJos project in java.
+If you want develop your software in eclipse, you can add a special tool for create a leJos project. For that go to Help -> Install New Software and put in "http://www.lejos.org/tools/eclipse/plugin/ev3" for install the add on. Now you can create our own leJos project in java.
 
 ## Connect to EV3 using leJos
 ### USB
