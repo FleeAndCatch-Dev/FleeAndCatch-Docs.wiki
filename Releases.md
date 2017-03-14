@@ -4,7 +4,7 @@
 
 # Java server application
 
-*[Newest release](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Backend/raw/follow/releases/v1.1.0.0/fleeandcatch.jar)
+[Newest release](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Backend/raw/follow/releases/v1.1.0.0/fleeandcatch.jar)
 * [v1.1.0.0](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Backend/raw/follow/releases/v1.1.0.0/fleeandcatch.jar)
 
 # Xamarin mobile application
