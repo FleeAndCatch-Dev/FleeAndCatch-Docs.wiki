@@ -102,3 +102,22 @@ Sub commands:
 * Start
 * Stop
 * Control
+
+## Position
+
+The position command set a position to the robot to drive automatic to them.
+
+| Objects        | Definition           |
+| ------------- |:-------------:|
+| String id     | Represents the sub commands |
+| String type   | Represents a command of the sub command |
+| String apiid  | Represents the id of the api |
+| Robot robot | Represents the current robot |
+| Position position | Represents the position to drive |
+
+Sub commands:
+* Begin
+* End
+* Start
+* Stop
+* Control
