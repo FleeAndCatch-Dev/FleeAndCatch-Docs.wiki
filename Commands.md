@@ -114,7 +114,7 @@ The position command set a position to the robot to drive automatic to them.
 | String apiid  | Represents the id of the api |
 | Robot robot | Represents the current robot |
 | Position position | Represents the position to drive |
-| Steering steering | Represents the steering of the robot |
+| Speed | Represents the speed of the controled robot |
 
 Sub commands:
 * Begin
