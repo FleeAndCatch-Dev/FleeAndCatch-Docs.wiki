@@ -1,7 +1,3 @@
-# LEGO Mindstorm EV3 leJos
-
-*
-
 # Java server application
 
 [Newest release](https://github.com/FleeAndCatch-Dev/FleeAndCatch-Backend/raw/follow/releases/v1.1.0.0/fleeandcatch.jar)
