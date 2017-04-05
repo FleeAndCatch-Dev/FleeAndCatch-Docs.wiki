@@ -16,20 +16,20 @@ In the spectator szenario, you can choose a runnable szenario to get some inform
 
 ## Control
 
-In the control szenario, you can choose a active robot from a list and control him in a new szenario. This szenario only accept the control of one robot. For the control, we use the sensors of the mobile device and send commands of that basic.
+In the control szenario, you can choose an active robot from a list and control him in a new szenario. This szenario only accept the control of one robot. For the control, we use the sensors of the mobile device and send commands of that basic.
 
 ## Synchron
 
-In the synchron szenario, you can choose a list of robots with a minimum size of two. All robots in this szenario get the same commands to look like a swarm behavior. This is the simplest version of a swarm behavior.
+In the synchron szenario, you can choose some robots with a minimum size of two. All robots in this szenario get the same commands to look like a swarm behavior. This is the simplest version of a swarm behavior.
 
 ## Follow
 
-In the follow szenario, you can choose a list of robots with a minimum size of two. You control the first robot with the app from your mobile device, the other robots get a position from the next robot in the list, where they must to drive. This is on of the difficult swarm behavior functions.
+In the follow szenario, you can choose some robots with a minimum size of two. You control the first robot with the app from your mobile device, the other robots get a position from the next robot in the list, where they must to drive. This is on of the difficult swarm behavior functions.
 
 ## Flee
 
-In the follow szenario, you can choose a list of robots with a minimum size of two. You control the first robot with the app from your mobile device, the other robots get a position from the next robot in the list, where they must to drive. This is on of the difficult swarm behavior functions.
+In the follow szenario, you can choose some robots with a minimum size of two. You control the first robot with the app from your mobile device, the other robots get a position from the next robot in the list, where they must to drive. This is on of the difficult swarm behavior functions.
 
 ## Catch
 
-In the follow szenario, you can choose a list of robots with a minimum size of two. You control the first robot with the app from your mobile device, the other robots get a position from the next robot in the list, where they must to drive. This is on of the difficult swarm behavior functions.
+In the follow szenario, you can choose some robots with a minimum size of two. You control the first robot with the app from your mobile device, the other robots get a position from the next robot in the list, where they must to drive. This is on of the difficult swarm behavior functions.
