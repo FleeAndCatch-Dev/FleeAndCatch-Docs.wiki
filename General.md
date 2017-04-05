@@ -28,4 +28,8 @@ In the follow szenario, you can choose a list of robots with a minimum size of t
 
 ## Flee
 
+In the follow szenario, you can choose a list of robots with a minimum size of two. You control the first robot with the app from your mobile device, the other robots get a position from the next robot in the list, where they must to drive. This is on of the difficult swarm behavior functions.
+
 ## Catch
+
+In the follow szenario, you can choose a list of robots with a minimum size of two. You control the first robot with the app from your mobile device, the other robots get a position from the next robot in the list, where they must to drive. This is on of the difficult swarm behavior functions.
