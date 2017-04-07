@@ -1,5 +1,3 @@
 The softwarearchitecture consist about three main components, the robot, app and backend. The robot get requests and interpret them of the base of definied algorithm to interact. For a synchronisation of data the robot update in a definied time the data of the high system with a command. With the app the user can control the swarm behaviour of the robots and choose one of the implemented scenarios, where the app regular send commands with control informations. The backend as server is the main point of the software, where the other components communicate with each other and save the date currently in object the show them in a java fx user interface.
 
-<img align="right" src="https://github.com/FleeAndCatch-Dev/FleeAndCatch-Docs/blob/master/documentation/images/logos/UWP/FleeAndCatch_Logo.png" width="200">
-
 <img align="center" src="https://github.com/FleeAndCatch-Dev/FleeAndCatch-Docs/blob/konzeption/documentation/images/konzeption/Softwarearchitecture.png" width="500">
