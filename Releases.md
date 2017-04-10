@@ -19,5 +19,5 @@ We only support Android and Windows application, if you would use iOS, you need 
 * [v1.1.1.0](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/synchron/releases/v1.1.1.0/fleeandcatch.fleeandcatch.apk)
 * [v1.1.2.0](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/synchron/releases/v1.1.2.0/fleeandcatch.fleeandcatch.apk)
 * [v1.1.3.0](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/synchron/releases/v1.1.3.0/fleeandcatch.fleeandcatch.apk)
-* [v1.2.0.0](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/synchron/releases/v1.2.0.0/fleeandcatch.fleeandcatch.apk)
-* [v1.2.0.1](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/synchron/releases/v1.2.0.1/fleeandcatch.fleeandcatch.apk)
+* [v1.2.0.0](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/single_fixes/releases/v1.2.0.0/fleeandcatch.fleeandcatch.apk)
+* [v1.2.0.1](https://github.com/FleeAndCatch-Dev/FleeAndCatch-App/raw/single_fixes/releases/v1.2.0.1/fleeandcatch.fleeandcatch.apk)
